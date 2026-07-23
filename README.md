@@ -1,0 +1,1 @@
+Age Calculator is a simple web application that calculates a person's age based on their date of birth. The user selects their birth date, clicks the Calculate Age button, and the application displays the age in years instantly.
